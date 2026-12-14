@@ -1,0 +1,55 @@
+PHOTO FILE NAMES
+================
+Save each photo in this folder with EXACTLY the name below (.jpg, .jpeg, .png or .webp).
+Square photos (for example 800 x 800 px) look best. Refresh the browser after adding.
+
+--- Plants ---
+monstera-deliciosa.jpg    (Monstera Deliciosa)
+snake-plant.jpg    (Snake Plant)
+golden-pothos-money-plant.jpg    (Golden Pothos (Money Plant))
+fiddle-leaf-fig.jpg    (Fiddle Leaf Fig)
+peace-lily.jpg    (Peace Lily)
+zz-plant.jpg    (ZZ Plant)
+areca-palm.jpg    (Areca Palm)
+jade-plant.jpg    (Jade Plant)
+desert-cactus.jpg    (Desert Cactus)
+aloe-vera.jpg    (Aloe Vera)
+lucky-bamboo.jpg    (Lucky Bamboo)
+boston-fern.jpg    (Boston Fern)
+miniature-rose.jpg    (Miniature Rose)
+tulsi-holy-basil.jpg    (Tulsi (Holy Basil))
+ficus-bonsai.jpg    (Ficus Bonsai)
+phalaenopsis-orchid.jpg    (Phalaenopsis Orchid)
+spider-plant.jpg    (Spider Plant)
+rubber-plant.jpg    (Rubber Plant)
+
+--- Pots ---
+classic-terracotta-pot-6-in.jpg    (Classic Terracotta Pot (6 in))
+matte-white-ceramic-bowl-pot.jpg    (Matte White Ceramic Bowl Pot)
+hanging-macrame-planter.jpg    (Hanging Macrame Planter)
+tall-fibre-cement-planter.jpg    (Tall Fibre Cement Planter)
+self-watering-pot.jpg    (Self-Watering Pot)
+charcoal-ceramic-pot-with-tray.jpg    (Charcoal Ceramic Pot with Tray)
+teak-wood-planter-box.jpg    (Teak Wood Planter Box)
+sage-green-glazed-pot.jpg    (Sage Green Glazed Pot)
+
+--- Manure & Soil ---
+organic-vermicompost-2-kg.jpg    (Organic Vermicompost (2 kg))
+cow-dung-manure-5-kg.jpg    (Cow Dung Manure (5 kg))
+cocopeat-block-5-kg.jpg    (Cocopeat Block (5 kg))
+bone-meal-fertilizer-1-kg.jpg    (Bone Meal Fertilizer (1 kg))
+neem-cake-powder-1-kg.jpg    (Neem Cake Powder (1 kg))
+premium-potting-mix-5-kg.jpg    (Premium Potting Mix (5 kg))
+seaweed-liquid-fertilizer-500-ml.jpg    (Seaweed Liquid Fertilizer (500 ml))
+all-purpose-npk-fertilizer-1-kg.jpg    (All-Purpose NPK Fertilizer (1 kg))
+
+--- Accessories ---
+garden-tool-set-3-pc.jpg    (Garden Tool Set (3 pc))
+brass-mist-sprayer-500-ml.jpg    (Brass Mist Sprayer (500 ml))
+soil-moisture-meter.jpg    (Soil Moisture Meter)
+seed-starter-kit.jpg    (Seed Starter Kit)
+copper-watering-can-1-5-l.jpg    (Copper Watering Can (1.5 L))
+pruning-shears.jpg    (Pruning Shears)
+gardening-gloves-pair.jpg    (Gardening Gloves (Pair))
+wooden-plant-stand.jpg    (Wooden Plant Stand)
+led-grow-light.jpg    (LED Grow Light)
